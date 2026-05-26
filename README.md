@@ -1,4 +1,5 @@
-# Sistema de Turnos — Alcaldía La Virginia
+# Sistema de Turnos — Alcaldía La Virginia 
+Hecho por: Santiago Mosquera Tabina
 
 Sistema web de gestión de turnos con prioridades para atención al ciudadano. Permite a los ciudadanos sacar turno desde un kiosco, a los operadores llamar turnos desde un panel y visualizar el estado en pantallas públicas.
 
@@ -296,4 +297,4 @@ app.fairness.ratio=3
 
 ## Licencia
 
-Proyecto académico — Universidad Autónoma de Manizales · 2025
+Proyecto académico — Universidad Visión de las Americás   · 2025
